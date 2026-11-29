@@ -1,4 +1,4 @@
 ignoredBuiltDependencies:
   - lefthook
-    - sharp
-    - unrs-resolver
+  - sharp
+  - unrs-resolver
