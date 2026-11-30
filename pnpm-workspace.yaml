@@ -2,3 +2,7 @@ ignoredBuiltDependencies:
   - lefthook
   - sharp
   - unrs-resolver
+
+overrides:
+  # firebase pins @grpc/grpc-js ~1.9.0, which has known advisories (GHSA-m9gg-hp2v-232j)
+  "@grpc/grpc-js": "^1.14.7"
