@@ -2,6 +2,7 @@
 
 import { FirebaseError } from "firebase/app";
 import { GoogleAuthProvider, signInWithPopup, signOut } from "firebase/auth";
+import Link from "next/link";
 import { useState } from "react";
 
 import { useAuth } from "@/components/auth/auth-provider";
@@ -42,6 +43,12 @@ export function AuthButton() {
           <p className="text-sm">
             Signed in as <strong>{user.displayName ?? user.email}</strong>
           </p>
+          <Link
+            href="/account"
+            className="text-sm underline underline-offset-4"
+          >
+            Your account
+          </Link>
           <button
             type="button"
             onClick={() => signOut(auth)}
