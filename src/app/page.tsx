@@ -1,3 +1,5 @@
+import { AuthButton } from "@/components/auth/auth-button";
+
 export default function Home() {
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col justify-center gap-4 px-6 py-16">
@@ -11,6 +13,7 @@ export default function Home() {
         Plan your whole arrival: the nearest airport, the route in, and
         accessible places to stay and visit nearby.
       </p>
+      <AuthButton />
     </main>
   );
 }
